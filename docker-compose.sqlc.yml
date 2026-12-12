@@ -1,0 +1,6 @@
+services:
+  sqlc:
+    image: golang:latest
+    volumes:
+      - .:/app
+    working_dir: /app
